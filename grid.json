@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:50:51.232228+00:00",
+  "generated_at": "2026-12-03T04:00:12.202326+00:00",
   "coverage_note": "Mapped 132 kV+ substations from OpenStreetMap. A nearby substation does not prove a data centre is connected to it.",
   "source": "OpenStreetMap via Overpass API",
   "licence": "ODbL 1.0 — © OpenStreetMap contributors",
@@ -14528,8 +14528,8 @@
       "operator": "SP Energy Networks",
       "voltage_v": 132000,
       "voltage_label": "132 kV",
-      "lat": 53.2976591,
-      "lng": -2.3735297,
+      "lat": 53.2976848,
+      "lng": -2.3735332,
       "source": "https://www.openstreetmap.org/way/94483651",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T22:49:11.195864+00:00",
+  "generated_at": "2026-12-03T03:58:26.272726+00:00",
   "source": "OpenStreetMap via Overpass API",
   "licence": "ODbL 1.0 — © OpenStreetMap contributors",
   "coverage_note": "UK-wide community-mapped data-centre features. Coverage is substantial but not guaranteed complete.",
-  "count": 307,
+  "count": 308,
   "items": [
     {
       "id": "osm-way-23674117",
@@ -541,6 +541,26 @@
       "postcode": "AL4 9NH",
       "city": "St Albans",
       "source": "https://www.openstreetmap.org/way/203500066",
+      "source_type": "OpenStreetMap",
+      "licence": "ODbL 1.0",
+      "verified": false
+    },
+    {
+      "id": "osm-node-14444236919",
+      "name": "BT Ireland Site 3 Data Centre",
+      "operator": "BT Ireland",
+      "owner": null,
+      "operator_wikidata": null,
+      "owner_wikidata": null,
+      "brand_wikidata": null,
+      "wikidata": null,
+      "ref": "BT Ireland (Site 3)",
+      "status": "Mapped existing site",
+      "lat": 54.5945899,
+      "lng": -5.8649266,
+      "postcode": null,
+      "city": null,
+      "source": "https://www.openstreetmap.org/node/14444236919",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0",
       "verified": false
