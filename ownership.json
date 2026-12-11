@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T15:41:10.878796+00:00",
+  "generated_at": "2026-12-11T21:02:50.198574+00:00",
   "source": "Wikidata",
   "licence": "CC0 1.0",
   "method": "Only OSM records with explicit Wikidata identifiers are enriched; parent chains follow P749. Missing or ambiguous ownership remains unknown.",
-  "count": 85,
+  "count": 79,
   "items": [
     {
       "site_id": "osm-way-1161721011",
@@ -347,6 +347,27 @@
       "ultimate_parent": "CyrusOne",
       "ultimate_parent_qid": "Q16953751",
       "ultimate_parent_country": "United States",
+      "licence": "CC0 1.0",
+      "confidence": "open-linked-data; no name guessing"
+    },
+    {
+      "site_id": "osm-way-220442829",
+      "source_qid": "Q139890258",
+      "source_role": "operator",
+      "chain": [
+        {
+          "qid": "Q139890258",
+          "name": "nLighten",
+          "country_qid": "Q55",
+          "headquarters_qid": "Q1614044",
+          "source": "https://www.wikidata.org/wiki/Q139890258",
+          "country": "Netherlands",
+          "headquarters": "Schiphol-Rijk"
+        }
+      ],
+      "ultimate_parent": "nLighten",
+      "ultimate_parent_qid": "Q139890258",
+      "ultimate_parent_country": "Netherlands",
       "licence": "CC0 1.0",
       "confidence": "open-linked-data; no name guessing"
     },
@@ -1085,146 +1106,6 @@
       "ultimate_parent": "Microsoft",
       "ultimate_parent_qid": "Q2283",
       "ultimate_parent_country": "United States",
-      "licence": "CC0 1.0",
-      "confidence": "open-linked-data; no name guessing"
-    },
-    {
-      "site_id": "osm-way-17663535",
-      "source_qid": "Q139890258",
-      "source_role": "operator",
-      "chain": [
-        {
-          "qid": "Q139890258",
-          "name": "nLighten",
-          "country_qid": "Q55",
-          "headquarters_qid": null,
-          "source": "https://www.wikidata.org/wiki/Q139890258",
-          "country": "Netherlands"
-        }
-      ],
-      "ultimate_parent": "nLighten",
-      "ultimate_parent_qid": "Q139890258",
-      "ultimate_parent_country": "Netherlands",
-      "licence": "CC0 1.0",
-      "confidence": "open-linked-data; no name guessing"
-    },
-    {
-      "site_id": "osm-way-256764286",
-      "source_qid": "Q139890258",
-      "source_role": "operator",
-      "chain": [
-        {
-          "qid": "Q139890258",
-          "name": "nLighten",
-          "country_qid": "Q55",
-          "headquarters_qid": null,
-          "source": "https://www.wikidata.org/wiki/Q139890258",
-          "country": "Netherlands"
-        }
-      ],
-      "ultimate_parent": "nLighten",
-      "ultimate_parent_qid": "Q139890258",
-      "ultimate_parent_country": "Netherlands",
-      "licence": "CC0 1.0",
-      "confidence": "open-linked-data; no name guessing"
-    },
-    {
-      "site_id": "osm-way-891871959",
-      "source_qid": "Q139890258",
-      "source_role": "operator",
-      "chain": [
-        {
-          "qid": "Q139890258",
-          "name": "nLighten",
-          "country_qid": "Q55",
-          "headquarters_qid": null,
-          "source": "https://www.wikidata.org/wiki/Q139890258",
-          "country": "Netherlands"
-        }
-      ],
-      "ultimate_parent": "nLighten",
-      "ultimate_parent_qid": "Q139890258",
-      "ultimate_parent_country": "Netherlands",
-      "licence": "CC0 1.0",
-      "confidence": "open-linked-data; no name guessing"
-    },
-    {
-      "site_id": "osm-way-57977045",
-      "source_qid": "Q139890258",
-      "source_role": "operator",
-      "chain": [
-        {
-          "qid": "Q139890258",
-          "name": "nLighten",
-          "country_qid": "Q55",
-          "headquarters_qid": null,
-          "source": "https://www.wikidata.org/wiki/Q139890258",
-          "country": "Netherlands"
-        }
-      ],
-      "ultimate_parent": "nLighten",
-      "ultimate_parent_qid": "Q139890258",
-      "ultimate_parent_country": "Netherlands",
-      "licence": "CC0 1.0",
-      "confidence": "open-linked-data; no name guessing"
-    },
-    {
-      "site_id": "osm-way-711646220",
-      "source_qid": "Q139890258",
-      "source_role": "operator",
-      "chain": [
-        {
-          "qid": "Q139890258",
-          "name": "nLighten",
-          "country_qid": "Q55",
-          "headquarters_qid": null,
-          "source": "https://www.wikidata.org/wiki/Q139890258",
-          "country": "Netherlands"
-        }
-      ],
-      "ultimate_parent": "nLighten",
-      "ultimate_parent_qid": "Q139890258",
-      "ultimate_parent_country": "Netherlands",
-      "licence": "CC0 1.0",
-      "confidence": "open-linked-data; no name guessing"
-    },
-    {
-      "site_id": "osm-way-220442829",
-      "source_qid": "Q139890258",
-      "source_role": "operator",
-      "chain": [
-        {
-          "qid": "Q139890258",
-          "name": "nLighten",
-          "country_qid": "Q55",
-          "headquarters_qid": null,
-          "source": "https://www.wikidata.org/wiki/Q139890258",
-          "country": "Netherlands"
-        }
-      ],
-      "ultimate_parent": "nLighten",
-      "ultimate_parent_qid": "Q139890258",
-      "ultimate_parent_country": "Netherlands",
-      "licence": "CC0 1.0",
-      "confidence": "open-linked-data; no name guessing"
-    },
-    {
-      "site_id": "osm-way-558958575",
-      "source_qid": "Q139890258",
-      "source_role": "operator",
-      "chain": [
-        {
-          "qid": "Q139890258",
-          "name": "nLighten",
-          "country_qid": "Q55",
-          "headquarters_qid": null,
-          "source": "https://www.wikidata.org/wiki/Q139890258",
-          "country": "Netherlands"
-        }
-      ],
-      "ultimate_parent": "nLighten",
-      "ultimate_parent_qid": "Q139890258",
-      "ultimate_parent_country": "Netherlands",
       "licence": "CC0 1.0",
       "confidence": "open-linked-data; no name guessing"
     },

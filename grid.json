@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:42:30.211391+00:00",
+  "generated_at": "2026-12-11T21:04:20.575407+00:00",
   "coverage_note": "Mapped 132 kV+ substations from OpenStreetMap. A nearby substation does not prove a data centre is connected to it.",
   "source": "OpenStreetMap via Overpass API",
   "licence": "ODbL 1.0 — © OpenStreetMap contributors",
