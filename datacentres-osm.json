@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T19:48:42.369783+00:00",
+  "generated_at": "2026-12-14T21:08:58.360401+00:00",
   "source": "OpenStreetMap via Overpass API",
   "licence": "ODbL 1.0 — © OpenStreetMap contributors",
   "coverage_note": "UK-wide community-mapped data-centre features. Coverage is substantial but not guaranteed complete.",
-  "count": 308,
+  "count": 309,
   "items": [
     {
       "id": "osm-way-23674117",
@@ -21,6 +21,26 @@
       "postcode": "RH10 9EY",
       "city": "Crawley",
       "source": "https://www.openstreetmap.org/way/23674117",
+      "source_type": "OpenStreetMap",
+      "licence": "ODbL 1.0",
+      "verified": false
+    },
+    {
+      "id": "osm-way-1319704150",
+      "name": "Ada Infrastructure",
+      "operator": "Ada Infrastructure",
+      "owner": null,
+      "operator_wikidata": null,
+      "owner_wikidata": null,
+      "brand_wikidata": null,
+      "wikidata": null,
+      "ref": "LCY11",
+      "status": "Under construction",
+      "lat": 51.5029063,
+      "lng": 0.0161516,
+      "postcode": null,
+      "city": null,
+      "source": "https://www.openstreetmap.org/way/1319704150",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0",
       "verified": false

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:50:20.135083+00:00",
+  "generated_at": "2026-12-14T21:11:54.593848+00:00",
   "coverage_note": "Mapped 132 kV+ substations from OpenStreetMap. A nearby substation does not prove a data centre is connected to it.",
   "source": "OpenStreetMap via Overpass API",
   "licence": "ODbL 1.0 — © OpenStreetMap contributors",
@@ -2417,7 +2417,7 @@
     {
       "id": "osm-grid-way-32227788",
       "name": "Norwich Main Substation",
-      "operator": "EDF Energy Networks Ltd.",
+      "operator": "NGET",
       "voltage_v": 400000,
       "voltage_label": "400 kV",
       "lat": 52.5740327,
@@ -5187,6 +5187,18 @@
       "licence": "ODbL 1.0"
     },
     {
+      "id": "osm-grid-way-671612790",
+      "name": "National Grid",
+      "operator": "National Grid",
+      "voltage_v": 275000,
+      "voltage_label": "275 kV",
+      "lat": 53.5754144,
+      "lng": -1.0966261,
+      "source": "https://www.openstreetmap.org/way/671612790",
+      "source_type": "OpenStreetMap",
+      "licence": "ODbL 1.0"
+    },
+    {
       "id": "osm-grid-way-1248881330",
       "name": "National Grid Electricity Distribution Plc",
       "operator": "National Grid Electricity Distribution Plc",
@@ -5651,18 +5663,6 @@
       "lat": 53.4121576,
       "lng": -1.3866313,
       "source": "https://www.openstreetmap.org/way/147475796",
-      "source_type": "OpenStreetMap",
-      "licence": "ODbL 1.0"
-    },
-    {
-      "id": "osm-grid-way-671612790",
-      "name": "Thorpe Marsh 275",
-      "operator": "National Grid",
-      "voltage_v": 275000,
-      "voltage_label": "275 kV",
-      "lat": 53.5754679,
-      "lng": -1.0965654,
-      "source": "https://www.openstreetmap.org/way/671612790",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
     },
