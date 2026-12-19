@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T21:11:54.593848+00:00",
+  "generated_at": "2026-12-19T10:11:35.446039+00:00",
   "coverage_note": "Mapped 132 kV+ substations from OpenStreetMap. A nearby substation does not prove a data centre is connected to it.",
   "source": "OpenStreetMap via Overpass API",
   "licence": "ODbL 1.0 — © OpenStreetMap contributors",
-  "count": 1726,
+  "count": 1725,
   "national_context": {
     "as_of": "2026-07-29",
     "demand_connection_applications_gw": 125,
@@ -1059,14 +1059,14 @@
       "licence": "ODbL 1.0"
     },
     {
-      "id": "osm-grid-way-1263095953",
+      "id": "osm-grid-way-1263095951",
       "name": "Fort Augustus Substation",
       "operator": "SSEN Transmission",
       "voltage_v": 400000,
       "voltage_label": "400 kV",
-      "lat": 57.1350427,
-      "lng": -4.7182251,
-      "source": "https://www.openstreetmap.org/way/1263095953",
+      "lat": 57.1357213,
+      "lng": -4.71821,
+      "source": "https://www.openstreetmap.org/way/1263095951",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
     },
@@ -1623,6 +1623,18 @@
       "licence": "ODbL 1.0"
     },
     {
+      "id": "osm-grid-way-1204909250",
+      "name": "Hornsea 3 Offshore Wind Farm Substation",
+      "operator": "Ørsted",
+      "voltage_v": 400000,
+      "voltage_label": "400 kV",
+      "lat": 52.5835485,
+      "lng": 1.2613523,
+      "source": "https://www.openstreetmap.org/way/1204909250",
+      "source_type": "OpenStreetMap",
+      "licence": "ODbL 1.0"
+    },
+    {
       "id": "osm-grid-way-532708488",
       "name": "Hornsea Offshore Wind Farm Substation",
       "operator": null,
@@ -1691,18 +1703,6 @@
       "lat": 55.720458,
       "lng": -4.8905115,
       "source": "https://www.openstreetmap.org/way/308653843",
-      "source_type": "OpenStreetMap",
-      "licence": "ODbL 1.0"
-    },
-    {
-      "id": "osm-grid-way-32604320",
-      "name": "Hurst Substation",
-      "operator": "National Grid Electricity Transmission",
-      "voltage_v": 400000,
-      "voltage_label": "400 kV",
-      "lat": 51.4328053,
-      "lng": 0.1549672,
-      "source": "https://www.openstreetmap.org/way/32604320",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
     },
@@ -2129,7 +2129,7 @@
     {
       "id": "osm-grid-way-689626274",
       "name": "Melgarve Substation",
-      "operator": null,
+      "operator": "SSEN Transmission",
       "voltage_v": 400000,
       "voltage_label": "400 kV",
       "lat": 57.0272831,
@@ -2319,18 +2319,6 @@
       "licence": "ODbL 1.0"
     },
     {
-      "id": "osm-grid-way-447297184",
-      "name": "New Cross Substation",
-      "operator": "National Grid",
-      "voltage_v": 400000,
-      "voltage_label": "400 kV",
-      "lat": 51.4837733,
-      "lng": -0.0590649,
-      "source": "https://www.openstreetmap.org/way/447297184",
-      "source_type": "OpenStreetMap",
-      "licence": "ODbL 1.0"
-    },
-    {
       "id": "osm-grid-way-820231183",
       "name": "New Deer Substation",
       "operator": "Scottish and Southern Electricity Networks",
@@ -2417,11 +2405,11 @@
     {
       "id": "osm-grid-way-32227788",
       "name": "Norwich Main Substation",
-      "operator": "NGET",
+      "operator": "National Grid",
       "voltage_v": 400000,
       "voltage_label": "400 kV",
-      "lat": 52.5740327,
-      "lng": 1.2722537,
+      "lat": 52.5741806,
+      "lng": 1.2708432,
       "source": "https://www.openstreetmap.org/way/32227788",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
@@ -4251,18 +4239,6 @@
       "licence": "ODbL 1.0"
     },
     {
-      "id": "osm-grid-way-1263095951",
-      "name": "Fort Augustus Substation",
-      "operator": "SSEN Transmission",
-      "voltage_v": 275000,
-      "voltage_label": "275 kV",
-      "lat": 57.136269,
-      "lng": -4.7182635,
-      "source": "https://www.openstreetmap.org/way/1263095951",
-      "source_type": "OpenStreetMap",
-      "licence": "ODbL 1.0"
-    },
-    {
       "id": "osm-grid-way-143221984",
       "name": "Fourstones Substation",
       "operator": "National Grid",
@@ -4827,6 +4803,18 @@
       "licence": "ODbL 1.0"
     },
     {
+      "id": "osm-grid-way-32604320",
+      "name": "Hurst Substation",
+      "operator": "National Grid Electricity Transmission",
+      "voltage_v": 275000,
+      "voltage_label": "275 kV",
+      "lat": 51.4328053,
+      "lng": 0.1549672,
+      "source": "https://www.openstreetmap.org/way/32604320",
+      "source_type": "OpenStreetMap",
+      "licence": "ODbL 1.0"
+    },
+    {
       "id": "osm-grid-way-1307462736",
       "name": "Inverarnan Substation",
       "operator": "SP Energy Networks",
@@ -5231,6 +5219,18 @@
       "lat": 55.8089863,
       "lng": -4.4782737,
       "source": "https://www.openstreetmap.org/way/143398451",
+      "source_type": "OpenStreetMap",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "id": "osm-grid-way-447297184",
+      "name": "New Cross Gas Insulated Substation",
+      "operator": "National Grid",
+      "voltage_v": 275000,
+      "voltage_label": "275 kV",
+      "lat": 51.4837733,
+      "lng": -0.0590649,
+      "source": "https://www.openstreetmap.org/way/447297184",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
     },
@@ -5777,11 +5777,11 @@
     {
       "id": "osm-grid-way-495512692",
       "name": "Tummel Substation",
-      "operator": "National Grid",
+      "operator": "SSEN Transmission",
       "voltage_v": 275000,
       "voltage_label": "275 kV",
-      "lat": 56.7068901,
-      "lng": -4.0286766,
+      "lat": 56.7069123,
+      "lng": -4.0286435,
       "source": "https://www.openstreetmap.org/way/495512692",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
@@ -9284,8 +9284,8 @@
       "operator": null,
       "voltage_v": 132000,
       "voltage_label": "132 kV",
-      "lat": 51.3782681,
-      "lng": -2.3542064,
+      "lat": 51.3782774,
+      "lng": -2.3542018,
       "source": "https://www.openstreetmap.org/way/40171313",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
@@ -10133,11 +10133,11 @@
     {
       "id": "osm-grid-way-32809758",
       "name": "Errochty Switching Station",
-      "operator": null,
+      "operator": "SSEN Transmission",
       "voltage_v": 132000,
       "voltage_label": "132 kV",
-      "lat": 56.7070151,
-      "lng": -4.0112469,
+      "lat": 56.7070193,
+      "lng": -4.0114758,
       "source": "https://www.openstreetmap.org/way/32809758",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
@@ -10475,18 +10475,6 @@
       "lat": 52.9800346,
       "lng": -2.0438979,
       "source": "https://www.openstreetmap.org/way/87207943",
-      "source_type": "OpenStreetMap",
-      "licence": "ODbL 1.0"
-    },
-    {
-      "id": "osm-grid-way-144179501",
-      "name": "Fort Augustus Substation",
-      "operator": "National Grid",
-      "voltage_v": 132000,
-      "voltage_label": "132 kV",
-      "lat": 57.1368452,
-      "lng": -4.7185926,
-      "source": "https://www.openstreetmap.org/way/144179501",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
     },
@@ -12431,6 +12419,18 @@
       "lat": 51.549408,
       "lng": -2.9716601,
       "source": "https://www.openstreetmap.org/way/295564870",
+      "source_type": "OpenStreetMap",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "id": "osm-grid-way-295892310",
+      "name": "High-voltage substation",
+      "operator": null,
+      "voltage_v": 132000,
+      "voltage_label": "132 kV",
+      "lat": 53.2950405,
+      "lng": -4.5993673,
+      "source": "https://www.openstreetmap.org/way/295892310",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
     },
@@ -15440,8 +15440,8 @@
       "operator": null,
       "voltage_v": 132000,
       "voltage_label": "132 kV",
-      "lat": 51.7672596,
-      "lng": -3.6464545,
+      "lat": 51.7672582,
+      "lng": -3.6464574,
       "source": "https://www.openstreetmap.org/way/553592953",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
@@ -16727,18 +16727,6 @@
       "lat": 51.6694131,
       "lng": -3.2178345,
       "source": "https://www.openstreetmap.org/way/96021088",
-      "source_type": "OpenStreetMap",
-      "licence": "ODbL 1.0"
-    },
-    {
-      "id": "osm-grid-way-295892310",
-      "name": "Penrhos",
-      "operator": "National Grid Transmission",
-      "voltage_v": 132000,
-      "voltage_label": "132 kV",
-      "lat": 53.2950405,
-      "lng": -4.5993673,
-      "source": "https://www.openstreetmap.org/way/295892310",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
     },
@@ -19061,11 +19049,11 @@
     {
       "id": "osm-grid-way-689625676",
       "name": "Stronelairg Wind Farm Substation",
-      "operator": null,
+      "operator": "SSEN Transmission",
       "voltage_v": 132000,
       "voltage_label": "132 kV",
-      "lat": 57.093803,
-      "lng": -4.4343392,
+      "lat": 57.0937386,
+      "lng": -4.4348327,
       "source": "https://www.openstreetmap.org/way/689625676",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0"
