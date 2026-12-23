@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T11:46:38.988111+00:00",
+  "generated_at": "2026-12-23T11:37:40.831672+00:00",
   "source": "OpenStreetMap via Overpass API",
   "licence": "ODbL 1.0 — © OpenStreetMap contributors",
   "coverage_note": "UK-wide community-mapped data-centre features. Coverage is substantial but not guaranteed complete.",
-  "count": 309,
+  "count": 308,
   "items": [
     {
       "id": "osm-way-23674117",
@@ -5381,26 +5381,6 @@
       "postcode": null,
       "city": null,
       "source": "https://www.openstreetmap.org/node/12512246491",
-      "source_type": "OpenStreetMap",
-      "licence": "ODbL 1.0",
-      "verified": false
-    },
-    {
-      "id": "osm-node-11064014638",
-      "name": "UoS IT Services",
-      "operator": null,
-      "owner": null,
-      "operator_wikidata": null,
-      "owner_wikidata": null,
-      "brand_wikidata": null,
-      "wikidata": null,
-      "ref": null,
-      "status": "Mapped existing site",
-      "lat": 53.3808925,
-      "lng": -1.4850823,
-      "postcode": null,
-      "city": null,
-      "source": "https://www.openstreetmap.org/node/11064014638",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0",
       "verified": false
