@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T11:37:40.831672+00:00",
+  "generated_at": "2026-12-24T11:40:25.020613+00:00",
   "source": "OpenStreetMap via Overpass API",
   "licence": "ODbL 1.0 — © OpenStreetMap contributors",
   "coverage_note": "UK-wide community-mapped data-centre features. Coverage is substantial but not guaranteed complete.",
-  "count": 308,
+  "count": 309,
   "items": [
     {
       "id": "osm-way-23674117",
@@ -4021,6 +4021,26 @@
       "postcode": null,
       "city": "Coleraine",
       "source": "https://www.openstreetmap.org/way/813089664",
+      "source_type": "OpenStreetMap",
+      "licence": "ODbL 1.0",
+      "verified": false
+    },
+    {
+      "id": "osm-relation-23151727",
+      "name": "Proposed Data Centre",
+      "operator": null,
+      "owner": null,
+      "operator_wikidata": null,
+      "owner_wikidata": null,
+      "brand_wikidata": null,
+      "wikidata": null,
+      "ref": null,
+      "status": "Mapped existing site",
+      "lat": 50.9707378,
+      "lng": -4.1362131,
+      "postcode": null,
+      "city": null,
+      "source": "https://www.openstreetmap.org/relation/23151727",
       "source_type": "OpenStreetMap",
       "licence": "ODbL 1.0",
       "verified": false
