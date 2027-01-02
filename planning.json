@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:56:10.905527+00:00",
+  "updated": "2027-01-02T11:36:25.432187+00:00",
   "policy": "Open-data-only planning layer. Every enabled upstream dataset has an explicit open licence.",
   "coverage_by_nation": {
     "England": {
@@ -7,21 +7,21 @@
       "source": "https://www.planning.data.gov.uk/dataset/planning-application",
       "licence": "Open Government Licence v3.0 — © Crown copyright and database right",
       "coverage": "Planning Data planning-application specification is in development and participating-authority coverage is incomplete.",
-      "updated": "2027-01-01T12:56:07.826079+00:00"
+      "updated": "2027-01-02T11:36:22.339165+00:00"
     },
     "Scotland": {
       "count": 0,
       "source": "https://data.spatialhub.scot/en/dataset/planning_applications_official-is",
       "licence": "Open Government Licence v3.0",
       "coverage": "Official Scotland planning-application dataset; publisher states all 34 planning authorities provide data daily.",
-      "updated": "2027-01-01T12:56:08.225769+00:00"
+      "updated": "2027-01-02T11:36:22.512020+00:00"
     },
     "Northern Ireland": {
       "count": 0,
       "source": "https://admin.opendatani.gov.uk/dataset/northern-ireland-planning-statistics-annual-dataset",
       "licence": "Open Government Licence v3.0",
       "coverage": "Validated annual planning dataset. It is not a live daily planning feed.",
-      "updated": "2027-01-01T12:56:10.852655+00:00"
+      "updated": "2027-01-02T11:36:25.369982+00:00"
     },
     "Wales": {
       "count": 0,
